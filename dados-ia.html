@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Braga · Analista de Dados e IA</title>
+<meta name="description" content="Currículo de Gabriel Braga para Analista de Dados e IA: ETL, SQL, Power BI, automação de relatórios e IA generativa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=block" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0e14; --bg2: #0f1521; --bg3: #151c2b;
+  --borda: #1e2d45; --borda2: #243450;
+  --ciano: #00d4ff; --ciano-fundo: rgba(0, 212, 255, .10);
+  --verde: #39ff7e;
+  --texto: #e2e8f0; --texto2: #8fa0b3; --texto3: #5a6b7d;
+  --mono: 'JetBrains Mono', monospace; --sans: 'Inter', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { background: var(--bg); color: var(--texto); font: 400 13px/1.55 var(--sans); }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--ciano); }
+
+.pagina { max-width: 900px; margin: 0 auto; padding: 36px 40px; }
+.pagina + .pagina { border-top: 1px solid var(--borda); }
+
+/* topo */
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+  font: 400 11px var(--mono); color: var(--texto2); padding-bottom: 14px; border-bottom: 1px solid var(--borda); }
+.barra .marca { color: var(--ciano); font-weight: 700; }
+.barra .contatos { display: flex; gap: 16px; flex-wrap: wrap; }
+.etiqueta { display: flex; align-items: center; gap: 10px; margin: 26px 0 10px;
+  font: 400 10.5px var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--ciano); }
+.etiqueta::before { content: ""; width: 26px; height: 1px; background: var(--ciano); }
+h1 { font: 700 40px/1.1 var(--sans); letter-spacing: -.02em; }
+h1 span { color: var(--ciano); }
+.cargo { margin-top: 8px; font: 300 16px var(--sans); color: var(--texto2); }
+.resumo { margin-top: 14px; color: var(--texto2); max-width: 760px; }
+.resumo b { color: var(--texto); font-weight: 500; }
+
+/* números */
+.numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 22px;
+  padding-top: 18px; border-top: 1px solid var(--borda); }
+.numeros b { display: block; font: 700 22px var(--mono); color: var(--ciano); white-space: nowrap; }
+.numeros span { display: block; margin-top: 4px; font: 400 9.5px/1.4 var(--mono); letter-spacing: .06em;
+  text-transform: uppercase; color: var(--texto3); }
+
+/* seções */
+section { margin-top: 26px; }
+.rotulo { font: 400 10.5px var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ciano); }
+h2 { margin-top: 3px; font: 600 20px var(--sans); letter-spacing: -.01em; }
+.sub { margin-top: 3px; color: var(--texto3); font-size: 12px; }
+.grade { display: grid; gap: 10px; margin-top: 14px; }
+.g2 { grid-template-columns: repeat(2, 1fr); }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.cartao { background: var(--bg2); border: 1px solid var(--borda); border-radius: 8px; padding: 12px 14px;
+  break-inside: avoid; }
+.cartao h3 { font: 700 10.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ciano); }
+.cartao p { margin-top: 6px; font-size: 12px; color: var(--texto2); }
+.cartao p b { color: var(--texto); font-weight: 500; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.chips span { font: 400 10px var(--mono); color: var(--texto); background: var(--bg3);
+  border: 1px solid var(--borda2); border-radius: 4px; padding: 2px 7px; }
+.chips.ciano span { color: var(--ciano); background: var(--ciano-fundo); border-color: transparent; }
+
+/* experiência */
+.linha-tempo { margin-top: 14px; border-left: 1px solid var(--borda2); padding-left: 20px; }
+.emprego { position: relative; padding-bottom: 16px; break-inside: avoid; }
+.emprego:last-child { padding-bottom: 0; }
+.emprego::before { content: ""; position: absolute; left: -24.5px; top: 4px; width: 8px; height: 8px;
+  border-radius: 50%; background: var(--ciano); box-shadow: 0 0 0 3px var(--ciano-fundo); }
+.quando { font: 400 10px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ciano); }
+.emprego h3 { margin-top: 2px; font: 600 15px var(--sans); }
+.onde { font-size: 12px; color: var(--texto3); }
+.emprego ul { margin-top: 6px; list-style: none; }
+.emprego li { position: relative; padding-left: 16px; margin-top: 3px; color: var(--texto2); font-size: 12.3px; }
+.emprego li::before { content: "▹"; position: absolute; left: 0; color: var(--ciano); }
+.emprego li b { color: var(--texto); font-weight: 500; }
+
+/* projetos */
+.projeto h4 { font: 600 13px var(--sans); color: var(--texto); }
+.projeto h4 a::after { content: " ↗"; color: var(--ciano); font-size: 11px; }
+
+/* certificações */
+.cert { display: flex; gap: 10px; align-items: flex-start; }
+.selo { flex: none; width: 34px; height: 34px; border-radius: 6px; display: grid; place-items: center;
+  font: 700 10px var(--mono); color: var(--ciano); background: var(--ciano-fundo); border: 1px solid var(--borda2); }
+.cert small { display: block; font: 400 9.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--texto3); }
+.cert strong { display: block; margin-top: 1px; font: 500 12.3px/1.35 var(--sans); color: var(--texto); }
+.cert em { display: block; margin-top: 2px; font: normal 400 10.5px var(--mono); color: var(--texto2); }
+.lista-mini { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; font: 400 10.5px var(--mono); color: var(--texto2); }
+.lista-mini li { list-style: none; }
+.lista-mini li::before { content: "› "; color: var(--ciano); }
+
+footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--borda);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  font: 400 10.5px var(--mono); color: var(--texto3); }
+
+@media (max-width: 680px) {
+  .pagina { padding: 24px 16px; }
+  h1 { font-size: 32px; }
+  .numeros, .g2, .g3 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 460px) {
+  .g2, .g3 { grid-template-columns: 1fr; }
+}
+
+@page { size: A4; margin: 0; }
+@media print {
+  body { font-size: 11px; }
+  .pagina { max-width: none; width: 210mm; height: 297mm; overflow: hidden; padding: 9mm 11mm; break-after: page; }
+  .etiqueta { margin: 16px 0 6px; }
+  h1 { font-size: 32px; }
+  .cargo { font-size: 14px; margin-top: 5px; }
+  .resumo { margin-top: 9px; font-size: 11.2px; }
+  .numeros { margin-top: 14px; padding-top: 12px; }
+  .numeros b { font-size: 19px; }
+  section { margin-top: 13px; }
+  h2 { font-size: 17px; }
+  .grade { margin-top: 8px; gap: 7px; }
+  .cartao { padding: 8px 11px; }
+  .cartao p { margin-top: 3px; font-size: 10.8px; line-height: 1.45; }
+  .chips { margin-top: 6px; gap: 4px; }
+  .chips span { font-size: 9.3px; padding: 1px 6px; }
+  .linha-tempo { margin-top: 9px; }
+  .emprego { padding-bottom: 8px; }
+  .emprego h3 { font-size: 13.5px; }
+  .emprego li { font-size: 11px; line-height: 1.45; margin-top: 2px; }
+  .selo { width: 28px; height: 28px; font-size: 9px; }
+  .cert strong { font-size: 11px; }
+  .lista-mini { margin-top: 7px; font-size: 9.8px; }
+  footer { margin-top: 14px; padding-top: 10px; }
+  .pagina:last-child { break-after: auto; }
+  .pagina + .pagina { border-top: 0; }
+  a:hover { color: inherit; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ PÁGINA 1 ============ -->
+<div class="pagina">
+
+<div class="barra">
+  <span class="marca">~/gabriel-braga</span>
+  <span class="contatos">
+    <a href="mailto:gafebraga@gmail.com">gafebraga@gmail.com</a>
+    <a href="https://www.linkedin.com/in/gabrielfebraga">in/gabrielfebraga</a>
+    <a href="https://github.com/gaab-braga">github.com/gaab-braga</a>
+    <span>Brasília, DF</span>
+  </span>
+</div>
+
+<div class="etiqueta">Analista de dados · IA</div>
+<h1>Gabriel <span>Braga</span></h1>
+<p class="cargo">ETL e SQL · Dashboards em Power BI · Automação de relatórios · IA generativa</p>
+<p class="resumo">Analista de dados há quase dois anos. Faço o caminho completo do dado: <b>extraio</b> de planilhas,
+sistemas e bancos com <b>SQL e Python</b>, <b>trato e padronizo</b>, <b>modelo as bases</b> e entrego
+<b>dashboards e relatórios</b> que a liderança usa para decidir. Numa empresa de tecnologia em seguros, criei do
+zero o <b>ETL que consolida os resultados financeiros</b> e a DRE gerencial da diretoria, conferida por testes a
+cada fechamento. Uso <b>IA generativa e agentes de IA</b> para automatizar análises e o meu próprio trabalho.</p>
+
+<div class="numeros">
+  <div><b>4 dias → min</b><span>relatório de orçamento<br>em Power BI</span></div>
+  <div><b>3 dias → 4 h</b><span>SLA de atendimento<br>com Power Automate</span></div>
+  <div><b>17.280</b><span>células da DRE conferidas<br>por ano, a cada fechamento</span></div>
+  <div><b>600+</b><span>testes automáticos de<br>qualidade dos dados</span></div>
+</div>
+
+<section>
+  <div class="rotulo">// da vaga à entrega</div>
+  <h2>O que já faço no dia a dia</h2>
+  <div class="grade g3">
+    <div class="cartao">
+      <h3>Coleta, ETL e integração</h3>
+      <p>Pipelines em Python que juntam <b>planilhas, exports de sistemas e XML de notas fiscais</b> em bases
+      únicas, atualizadas sem trabalho manual.</p>
+    </div>
+    <div class="cartao">
+      <h3>Tratamento e qualidade</h3>
+      <p>Remoção de <b>duplicidades</b>, padronização de cadastros e dados ausentes. A DRE <b>bate com a planilha
+      oficial célula a célula</b>.</p>
+    </div>
+    <div class="cartao">
+      <h3>SQL e modelagem</h3>
+      <p>Bases em <b>camadas (raw, stg, dw)</b> no PostgreSQL e consultas com JOIN e funções de janela
+      (ROW_NUMBER, LAG) para <b>cruzar fontes</b>.</p>
+    </div>
+    <div class="cartao">
+      <h3>Dashboards e KPIs</h3>
+      <p>Painéis de <b>metas no padrão IBCS</b> nas reuniões quinzenais da diretoria; DRE por produto, cliente e
+      vertical, com drill-through.</p>
+    </div>
+    <div class="cartao">
+      <h3>Automação e governança</h3>
+      <p>Relatórios recorrentes <b>automatizados</b>; fontes, fórmulas e critérios <b>documentados</b>; ajustes
+      <b>validados com as áreas</b> e registrados.</p>
+    </div>
+    <div class="cartao">
+      <h3>IA aplicada ao negócio</h3>
+      <p>Agente que responde <b>perguntas de negócio em português</b>, chatbot com <b>RAG</b> e agentes de IA no
+      desenvolvimento (acerto de <b>83% → 92%</b>).</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rotulo">// apoio às áreas</div>
+  <div class="grade g3">
+    <div class="cartao">
+      <h3>Financeiro</h3>
+      <p><b>DRE gerencial</b>, custos e rateios, execução orçamentária e <b>forecast</b> escolhido por backtest.</p>
+    </div>
+    <div class="cartao">
+      <h3>Marketing</h3>
+      <p>Campanhas de <b>Meta Ads</b>: ROAS, CPA, CTR e desempenho dos criativos, com dashboard e teste estatístico.</p>
+    </div>
+    <div class="cartao">
+      <h3>Retenção</h3>
+      <p>Modelos de <b>saída de pessoas</b> com curva de sobrevivência e SHAP, a mesma técnica usada para <b>churn</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rotulo">// habilidades técnicas</div>
+  <h2>Stack</h2>
+  <div class="grade g3">
+    <div class="cartao"><h3>SQL e dados</h3>
+      <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Modelagem em camadas</span><span>Dataverse</span></div></div>
+    <div class="cartao"><h3>BI e Excel</h3>
+      <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel avançado</span><span>VBA</span><span>IBCS</span></div></div>
+    <div class="cartao"><h3>Python e ETL</h3>
+      <div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>ETL</span><span>pytest</span><span>FastAPI</span></div></div>
+    <div class="cartao"><h3>Automação</h3>
+      <div class="chips"><span>Power Automate</span><span>VBA</span><span>Git</span><span>Docker</span><span>GitHub Actions</span></div></div>
+    <div class="cartao"><h3>Estatística e ML</h3>
+      <div class="chips"><span>Análise exploratória</span><span>Teste t</span><span>Backtest</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span></div></div>
+    <div class="cartao"><h3>IA generativa</h3>
+      <div class="chips"><span>LLMs</span><span>Gemini</span><span>OpenAI</span><span>Claude</span><span>Agentes de IA</span><span>RAG</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="grade g3">
+    <div class="cartao"><h3>Formação</h3>
+      <p><b>Bacharelado em Engenharia de Software</b> · IESB · previsão dez/2027</p></div>
+    <div class="cartao"><h3>Prêmios</h3>
+      <p><b>Hackathon IDP (CTF)</b>: medalha de prata, 2024 · Menção honrosa na OBMEP e na OMDF</p></div>
+    <div class="cartao"><h3>Idiomas</h3>
+      <p><b>Português</b> nativo · <b>Inglês</b> com fluência profissional</p></div>
+  </div>
+</section>
+
+</div>
+
+<!-- ============ PÁGINA 2 ============ -->
+<div class="pagina">
+
+<section style="margin-top:0">
+  <div class="rotulo">// trajetória profissional</div>
+  <h2>Experiência</h2>
+  <div class="linha-tempo">
+
+    <div class="emprego">
+      <div class="quando">fev 2026 – atual</div>
+      <h3>Analista de Inteligência e Performance</h3>
+      <div class="onde">Concept IaaS (Wiz Co) · empresa de tecnologia em seguros</div>
+      <ul>
+        <li>Construí do zero o <b>ETL em Python da DRE gerencial</b>, com rateios e publicação no <b>Power BI</b>:
+          o relatório que levava uma tarde fica disponível <b>na hora</b> para diretoria, gerência e dados.</li>
+        <li>Garanti a <b>confiabilidade dos números</b>: mais de 600 testes conferem <b>17.280 células por ano</b>
+          contra a planilha oficial a cada fechamento.</li>
+        <li>Criei os <b>painéis de atingimento de metas</b> (KPIs no padrão IBCS) usados nas reuniões quinzenais da diretoria.</li>
+        <li>Montei o <b>forecast da DRE</b> com o método escolhido por linha via backtest; os ajustes das áreas ficam registrados.</li>
+        <li>Automatizei estoque (XML de NF-e) e pagamentos em Python, Power Query e VBA, com checagem de
+          duplicidade e padronização de cadastros: <b>de 2 dias úteis para uma tarde</b>.</li>
+        <li>Desenvolvo <b>agentes de IA</b> para os fluxos internos: em avaliação, o acerto subiu de
+          <b>83% para 92%</b>, com cerca de 20% menos tokens.</li>
+      </ul>
+    </div>
+
+    <div class="emprego">
+      <div class="quando">abr 2025 – fev 2026</div>
+      <h3>Analista de Dados</h3>
+      <div class="onde">Ministério das Relações Exteriores (Itamaraty)</div>
+      <ul>
+        <li>Automatizei processos com Python e <b>Power Automate</b>: SLA de atendimento <b>de 3 dias para 4 horas</b>.</li>
+        <li>Construí <b>dashboards de execução orçamentária em Power BI (DAX)</b> para a chefia de contabilidade:
+          o relatório de 4 dias passou a sair <b>em minutos</b>.</li>
+        <li>Cuidei da <b>qualidade das bases</b> financeiras e contábeis com consultas SQL e modelos no Dataverse.</li>
+      </ul>
+    </div>
+
+    <div class="emprego">
+      <div class="quando">dez 2025 · freelance</div>
+      <h3>Analytics de mídia paga</h3>
+      <div class="onde">Brasal</div>
+      <ul>
+        <li>Montei <b>dashboards de campanhas de Meta Ads</b> (ROAS, CPA, CTR) e de desempenho dos criativos.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="rotulo">// portfólio</div>
+  <h2>Projetos no GitHub</h2>
+  <div class="grade g3">
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/dre-etl-pipeline">dre-etl-pipeline</a></h4>
+      <p>DRE do Excel para PostgreSQL em camadas, com checagens de qualidade e API.</p>
+      <div class="chips ciano"><span>ETL</span><span>PostgreSQL</span><span>FastAPI</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
+      <p>1.000 criativos (dados fictícios): teste t e modelos de ROAS. Dashboard em Dash.</p>
+      <div class="chips ciano"><span>Marketing</span><span>Estatística</span><span>Dash</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/marketing-analytics-agent">marketing-analytics-agent</a></h4>
+      <p>Agente com Gemini que responde em português perguntas sobre campanhas.</p>
+      <div class="chips ciano"><span>IA</span><span>Gemini</span><span>Google ADK</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/turnover-explainable-ml">turnover-explainable-ml</a></h4>
+      <p>Saída de funcionários com SHAP e curva de Kaplan-Meier. AUC de 0,771.</p>
+      <div class="chips ciano"><span>Retenção</span><span>SHAP</span><span>Sobrevivência</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h4>
+      <p>SQL com JOIN e funções de janela; limpeza conferida por gabarito.</p>
+      <div class="chips ciano"><span>SQL</span><span>pandas</span><span>Qualidade</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h4>
+      <p>5 milhões de transações: das 100 de maior risco, 98 eram lavagem.</p>
+      <div class="chips ciano"><span>Grande volume</span><span>XGBoost</span><span>Docker</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rotulo">// credenciais</div>
+  <h2>Certificações e cursos</h2>
+  <div class="grade g3">
+    <div class="cartao cert"><div class="selo">USP</div><div>
+      <small>Poli-USP · ago 2026</small>
+      <strong>Data Science Aplicado à Finanças</strong></div></div>
+    <div class="cartao cert"><div class="selo">MS</div><div>
+      <small>Microsoft · out 2026</small>
+      <strong>Microsoft Azure Machine Learning</strong><em>2 cursos</em></div></div>
+    <div class="cartao cert"><div class="selo">PA</div><div>
+      <small>Preditiva · 2024–25</small>
+      <strong>Formação em Data Science</strong><em>5 cursos · 250+ h</em></div></div>
+    <div class="cartao cert"><div class="selo">IBM</div><div>
+      <small>IBM · fev 2025</small>
+      <strong><a href="https://coursera.org/verify/O4G4AV7AEBNU">ETL and Data Pipelines with Shell, Airflow and Kafka</a></strong></div></div>
+    <div class="cartao cert"><div class="selo">ML</div><div>
+      <small>Stanford · fev 2025</small>
+      <strong><a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">Machine Learning Specialization</a></strong><em>3 cursos</em></div></div>
+    <div class="cartao cert"><div class="selo">DL</div><div>
+      <small>DeepLearning.AI · mai 2025</small>
+      <strong><a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">Deep Learning Specialization</a></strong><em>5 cursos</em></div></div>
+  </div>
+  <ul class="lista-mini">
+    <li>IA Generativa · IESB · 2025</li>
+    <li>Santander Tech+ Data Science · Ada · 11 h</li>
+    <li>MySQL · Curso em Vídeo · 40 h</li>
+    <li>Microsoft Copilot · DataCamp</li>
+    <li>IA e Produtividade · Google / Santander</li>
+  </ul>
+</section>
+
+<footer>
+  <span>gafebraga@gmail.com · linkedin.com/in/gabrielfebraga · github.com/gaab-braga</span>
+  <span>Brasília, DF · nov 2026</span>
+</footer>
+
+</div>
+</body>
+</html>
