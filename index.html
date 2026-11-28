@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Braga · Analista de Dados e IA</title>
-<meta name="description" content="Currículo de Gabriel Braga para Analista de Dados e IA: ETL, SQL, Power BI, automação de relatórios e IA generativa.">
+<title>Gabriel Braga · Data Scientist · ML Engineer</title>
+<meta name="description" content="Currículo de Gabriel Braga, Data Scientist e ML Engineer: machine learning do dado ao deploy, estatística, LLMs e RAG.">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Gabriel Braga · Analista de Dados e IA">
-<meta property="og:description" content="ETL e SQL, dashboards em Power BI, automação de relatórios e IA generativa.">
+<meta property="og:title" content="Gabriel Braga · Data Scientist · ML Engineer">
+<meta property="og:description" content="Machine learning do dado ao deploy: feature engineering, validação, API com Docker e CI, LLMs e RAG.">
 <meta property="og:url" content="https://gaab-braga.github.io/">
 <meta property="og:locale" content="pt_BR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -159,77 +159,60 @@ footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--borda)
     <a href="https://www.linkedin.com/in/gabrielfebraga">in/gabrielfebraga</a>
     <a href="https://github.com/gaab-braga">github.com/gaab-braga</a>
     <span>Brasília, DF</span>
-    <a class="so-tela pdf" href="curriculo-dados-ia.pdf" download>PDF ↓</a>
+    <a class="so-tela pdf" href="curriculo.pdf" download>PDF ↓</a>
   </span>
 </div>
 
-<div class="etiqueta">Analista de dados · IA</div>
+<div class="etiqueta">Data Scientist · ML Engineer</div>
 <h1>Gabriel <span>Braga</span></h1>
-<p class="cargo">ETL e SQL · Dashboards em Power BI · Automação de relatórios · IA generativa</p>
-<p class="resumo">Analista de dados há quase dois anos. Faço o caminho completo do dado: <b>extraio</b> de planilhas,
-sistemas e bancos com <b>SQL e Python</b>, <b>trato e padronizo</b>, <b>modelo as bases</b> e entrego
-<b>dashboards e relatórios</b> que a liderança usa para decidir. Numa empresa de tecnologia em seguros, criei do
-zero o <b>ETL que consolida os resultados financeiros</b> e a DRE gerencial da diretoria, conferida por testes a
-cada fechamento. Uso <b>IA generativa e agentes de IA</b> para automatizar análises e o meu próprio trabalho.</p>
+<p class="cargo">Machine learning do dado ao deploy · Python e SQL · LLMs e RAG</p>
+<p class="resumo">Trabalho com dados há quase dois anos, com foco em <b>machine learning de ponta a ponta</b>:
+<b>feature engineering</b> em SQL e Python, modelagem com <b>validação sem vazamento</b> e sempre contra um
+baseline, e entrega como <b>API com Docker e CI</b>, protegida por testes. Numa empresa de tecnologia em seguros,
+mantenho em produção o <b>modelo de churn de segurados</b>, cujas ações reduziram o cancelamento em 15%, e escolho
+o <b>forecast</b> por backtest. Também construo com <b>LLMs</b>: RAG com busca avaliada e agentes de IA medidos em
+casos reais.</p>
 
 <div class="numeros">
-  <div><b>4 dias → min</b><span>relatório de orçamento<br>em Power BI</span></div>
-  <div><b>3 dias → 4 h</b><span>SLA de atendimento<br>com Power Automate</span></div>
-  <div><b>17.280</b><span>células da DRE conferidas<br>por ano, a cada fechamento</span></div>
-  <div><b>600+</b><span>testes automáticos de<br>qualidade dos dados</span></div>
+  <div><b>−15%</b><span>churn de segurados com<br>modelo em produção</span></div>
+  <div><b>5 mi</b><span>transações modeladas<br>com split temporal</span></div>
+  <div><b>83% → 92%</b><span>acerto de agente de IA<br>em avaliação</span></div>
+  <div><b>600+</b><span>testes no pipeline de<br>dados em produção</span></div>
 </div>
 
 <section>
-  <div class="rotulo">// da vaga à entrega</div>
-  <h2>O que já faço no dia a dia</h2>
+  <div class="rotulo">// ciclo de vida de machine learning</div>
+  <h2>Do dado ao modelo em produção</h2>
   <div class="grade g3">
     <div class="cartao">
-      <h3>Coleta, ETL e integração</h3>
-      <p>Pipelines em Python que juntam <b>planilhas, exports de sistemas e XML de notas fiscais</b> em bases
-      únicas, atualizadas sem trabalho manual.</p>
+      <h3>Dados e features</h3>
+      <p>Features em <b>SQL com funções de janela</b> (ROW_NUMBER, LAG) e em pandas: janelas de 7 e 30 dias,
+      fan-in e fan-out, seleção por <b>IV/WoE</b>.</p>
     </div>
     <div class="cartao">
-      <h3>Tratamento e qualidade</h3>
-      <p>Remoção de <b>duplicidades</b>, padronização de cadastros e dados ausentes. A DRE <b>bate com a planilha
-      oficial célula a célula</b>.</p>
+      <h3>Modelagem</h3>
+      <p>Logística, random forest, <b>XGBoost e LightGBM</b>; tuning com <b>Optuna</b>, desbalanceamento extremo,
+      <b>calibração</b> e threshold por custo.</p>
     </div>
     <div class="cartao">
-      <h3>SQL e modelagem</h3>
-      <p>Bases em <b>camadas (raw, stg, dw)</b> no PostgreSQL e consultas com JOIN e funções de janela
-      (ROW_NUMBER, LAG) para <b>cruzar fontes</b>.</p>
+      <h3>Validação</h3>
+      <p><b>CV estratificada</b>, <b>split temporal</b> e previsão fora da dobra, sempre contra baseline;
+      forecast escolhido por <b>backtest</b> (WAPE, MASE).</p>
     </div>
     <div class="cartao">
-      <h3>Dashboards e KPIs</h3>
-      <p>Painéis de <b>metas no padrão IBCS</b> nas reuniões quinzenais da diretoria; DRE por produto, cliente e
-      vertical, com drill-through.</p>
+      <h3>Estatística e interpretação</h3>
+      <p><b>SHAP</b>, odds ratio, testes de hipótese (t, qui-quadrado, log-rank) e <b>análise de
+      sobrevivência</b> (Kaplan-Meier).</p>
     </div>
     <div class="cartao">
-      <h3>Automação e governança</h3>
-      <p>Relatórios recorrentes <b>automatizados</b>; fontes, fórmulas e critérios <b>documentados</b>; ajustes
-      <b>validados com as áreas</b> e registrados.</p>
+      <h3>Deploy e engenharia</h3>
+      <p><b>API de scoring em FastAPI</b>, Docker, <b>CI no GitHub Actions</b>, testes automatizados e model
+      card; pipeline de dados com 600+ testes.</p>
     </div>
     <div class="cartao">
-      <h3>IA aplicada ao negócio</h3>
-      <p>Agente que responde <b>perguntas de negócio em português</b>, chatbot com <b>RAG</b> e agentes de IA no
-      desenvolvimento (acerto de <b>83% → 92%</b>).</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="rotulo">// apoio às áreas</div>
-  <div class="grade g3">
-    <div class="cartao">
-      <h3>Financeiro</h3>
-      <p><b>DRE gerencial</b>, custos e rateios, execução orçamentária e <b>forecast</b> escolhido por backtest.</p>
-    </div>
-    <div class="cartao">
-      <h3>Marketing</h3>
-      <p>Campanhas de <b>Meta Ads</b>: ROAS, CPA, CTR e desempenho dos criativos, com dashboard e teste estatístico.</p>
-    </div>
-    <div class="cartao">
-      <h3>Retenção</h3>
-      <p>Modelos de <b>saída de pessoas</b> com curva de sobrevivência e SHAP, a mesma técnica usada para <b>churn</b>.</p>
+      <h3>LLMs e RAG</h3>
+      <p><b>RAG</b> com embeddings e <b>FAISS</b> (80% de acerto top-3 na busca), <b>tool calling</b> com
+      Gemini e <b>avaliação de agentes</b>.</p>
     </div>
   </div>
 </section>
@@ -238,30 +221,51 @@ cada fechamento. Uso <b>IA generativa e agentes de IA</b> para automatizar anál
   <div class="rotulo">// habilidades técnicas</div>
   <h2>Stack</h2>
   <div class="grade g3">
-    <div class="cartao"><h3>SQL e dados</h3>
-      <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Modelagem em camadas</span><span>Dataverse</span></div></div>
-    <div class="cartao"><h3>BI e Excel</h3>
-      <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel avançado</span><span>VBA</span><span>IBCS</span></div></div>
-    <div class="cartao"><h3>Python e ETL</h3>
-      <div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>ETL</span><span>pytest</span><span>FastAPI</span></div></div>
-    <div class="cartao"><h3>Automação</h3>
-      <div class="chips"><span>Power Automate</span><span>VBA</span><span>Git</span><span>Docker</span><span>GitHub Actions</span></div></div>
-    <div class="cartao"><h3>Estatística e ML</h3>
-      <div class="chips"><span>Análise exploratória</span><span>Teste t</span><span>Backtest</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span></div></div>
+    <div class="cartao"><h3>Machine learning</h3>
+      <div class="chips"><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>Optuna</span><span>SHAP</span><span>lifelines</span></div></div>
+    <div class="cartao"><h3>Estatística</h3>
+      <div class="chips"><span>Testes de hipótese</span><span>Regressão</span><span>Sobrevivência</span><span>Séries temporais</span><span>Backtest</span></div></div>
+    <div class="cartao"><h3>Deep learning</h3>
+      <div class="chips"><span>TensorFlow</span><span>Redes neurais</span><span>CNN</span><span>Modelos de sequência</span></div></div>
+    <div class="cartao"><h3>Dados e BI</h3>
+      <div class="chips"><span>Python</span><span>SQL</span><span>pandas</span><span>NumPy</span><span>PostgreSQL</span><span>Power BI</span></div></div>
+    <div class="cartao"><h3>Engenharia de ML</h3>
+      <div class="chips"><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>pytest</span><span>Git</span></div></div>
     <div class="cartao"><h3>IA generativa</h3>
-      <div class="chips"><span>LLMs</span><span>Gemini</span><span>OpenAI</span><span>Claude</span><span>Agentes de IA</span><span>RAG</span></div></div>
+      <div class="chips"><span>LLMs</span><span>RAG</span><span>Embeddings</span><span>FAISS</span><span>Tool calling</span><span>Agentes de IA</span></div></div>
   </div>
 </section>
 
 <section>
+  <div class="rotulo">// credenciais</div>
+  <h2>Certificações e cursos</h2>
   <div class="grade g3">
-    <div class="cartao"><h3>Formação</h3>
-      <p><b>Bacharelado em Engenharia de Software</b> · IESB · previsão dez/2027</p></div>
-    <div class="cartao"><h3>Prêmios</h3>
-      <p><b>Hackathon IDP (CTF)</b>: medalha de prata, 2024 · Menção honrosa na OBMEP e na OMDF</p></div>
-    <div class="cartao"><h3>Idiomas</h3>
-      <p><b>Português</b> nativo · <b>Inglês</b> técnico (leitura de documentação)</p></div>
+    <div class="cartao cert"><div class="selo">ML</div><div>
+      <small>Stanford e DeepLearning.AI · Coursera</small>
+      <strong><a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">Machine Learning Specialization</a></strong><em>concluída · 3 cursos · fev 2025</em></div></div>
+    <div class="cartao cert"><div class="selo">DL</div><div>
+      <small>DeepLearning.AI · Coursera</small>
+      <strong><a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">Deep Learning Specialization</a></strong><em>concluída · 5 cursos · mai 2025</em></div></div>
+    <div class="cartao cert"><div class="selo">MS</div><div>
+      <small>Microsoft · out 2026</small>
+      <strong>Microsoft Azure Machine Learning</strong><em>2 cursos</em></div></div>
+    <div class="cartao cert"><div class="selo">USP</div><div>
+      <small>Poli-USP · ago 2026</small>
+      <strong>Data Science Aplicado à Finanças</strong></div></div>
+    <div class="cartao cert"><div class="selo">IBM</div><div>
+      <small>IBM · fev 2025</small>
+      <strong><a href="https://coursera.org/verify/O4G4AV7AEBNU">ETL and Data Pipelines with Shell, Airflow and Kafka</a></strong></div></div>
+    <div class="cartao cert"><div class="selo">PA</div><div>
+      <small>Preditiva · 2024–25</small>
+      <strong>Formação em Data Science</strong><em>5 cursos · 250+ h</em></div></div>
   </div>
+  <ul class="lista-mini">
+    <li>IA Generativa · IESB · 2025</li>
+    <li>Santander Tech+ Data Science · Ada · 11 h</li>
+    <li>MySQL · Curso em Vídeo · 40 h</li>
+    <li>Microsoft Copilot · DataCamp</li>
+    <li>IA e Produtividade · Google / Santander</li>
+  </ul>
 </section>
 
 </div>
@@ -279,16 +283,16 @@ cada fechamento. Uso <b>IA generativa e agentes de IA</b> para automatizar anál
       <h3>Analista de Inteligência e Performance</h3>
       <div class="onde">Concept IaaS (Wiz Co) · empresa de tecnologia em seguros</div>
       <ul>
-        <li>Construí do zero o <b>ETL em Python da DRE gerencial</b>, com rateios e publicação no <b>Power BI</b>:
-          o relatório que levava uma tarde fica disponível <b>na hora</b> para diretoria, gerência e dados.</li>
-        <li>Garanti a <b>confiabilidade dos números</b>: mais de 600 testes conferem <b>17.280 células por ano</b>
-          contra a planilha oficial a cada fechamento.</li>
-        <li>Criei os <b>painéis de atingimento de metas</b> (KPIs no padrão IBCS) usados nas reuniões quinzenais da diretoria.</li>
-        <li>Montei o <b>forecast da DRE</b> com o método escolhido por linha via backtest; os ajustes das áreas ficam registrados.</li>
-        <li>Automatizei estoque (XML de NF-e) e pagamentos em Python, Power Query e VBA, com checagem de
-          duplicidade e padronização de cadastros: <b>de 2 dias úteis para uma tarde</b>.</li>
-        <li>Desenvolvo <b>agentes de IA</b> para os fluxos internos: em avaliação, o acerto subiu de
+        <li>Criei e mantenho em produção o <b>modelo preditivo de churn</b> dos segurados que chegam pelas
+          operações, com score recorrente, segmentação e painel para as áreas: as ações guiadas por ele
+          <b>reduziram o churn em 15%</b>.</li>
+        <li>Montei o <b>forecast da DRE</b> com o método escolhido por linha via <b>backtest</b> (WAPE e MASE contra
+          baseline ingênuo): o gradient boosting perdeu em 8 de 8 linhas e ficou de fora.</li>
+        <li>Construí do zero o <b>pipeline de dados em Python</b> da DRE gerencial, publicado no Power BI, com
+          <b>mais de 600 testes</b> que conferem 17.280 células por ano contra a fonte oficial.</li>
+        <li>Desenvolvo e <b>avalio agentes de IA</b> para os fluxos internos: em casos reais, o acerto subiu de
           <b>83% para 92%</b>, com cerca de 20% menos tokens.</li>
+        <li>Automatizei estoque (XML de NF-e) e pagamentos e criei os painéis de metas usados pela diretoria.</li>
       </ul>
     </div>
 
@@ -318,71 +322,54 @@ cada fechamento. Uso <b>IA generativa e agentes de IA</b> para automatizar anál
 
 <section>
   <div class="rotulo">// portfólio</div>
-  <h2>Projetos no GitHub</h2>
+  <h2>Projetos de machine learning</h2>
   <div class="grade g3">
     <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/dre-etl-pipeline">dre-etl-pipeline</a></h4>
-      <p>DRE do Excel para PostgreSQL em camadas, com checagens de qualidade e API.</p>
-      <div class="chips ciano"><span>ETL</span><span>PostgreSQL</span><span>FastAPI</span></div>
+      <h4><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h4>
+      <p>5 milhões de transações com 0,1% de positivos: XGBoost com Optuna e split temporal, calibração e
+      threshold por custo; API em FastAPI, Docker e CI.</p>
+      <div class="chips ciano"><span>XGBoost</span><span>Optuna</span><span>FastAPI</span><span>Docker</span></div>
     </div>
     <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
-      <p>1.000 criativos (dados fictícios): teste t e modelos de ROAS. Dashboard em Dash.</p>
-      <div class="chips ciano"><span>Marketing</span><span>Estatística</span><span>Dash</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/marketing-analytics-agent">marketing-analytics-agent</a></h4>
-      <p>Agente com Gemini que responde em português perguntas sobre campanhas.</p>
-      <div class="chips ciano"><span>IA</span><span>Gemini</span><span>Google ADK</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/turnover-explainable-ml">turnover-explainable-ml</a></h4>
-      <p>Saída de funcionários com SHAP e curva de Kaplan-Meier. AUC de 0,771.</p>
-      <div class="chips ciano"><span>Retenção</span><span>SHAP</span><span>Sobrevivência</span></div>
+      <h4><a href="https://github.com/gaab-braga/hr-attrition-analytics">hr-attrition-analytics</a></h4>
+      <p>Três classificadores com CV estratificada e previsão fora da dobra travada por teste; odds ratio,
+      log-rank e sobrevivência. AUC 0,816.</p>
+      <div class="chips ciano"><span>scikit-learn</span><span>Estatística</span><span>Sobrevivência</span></div>
     </div>
     <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h4>
-      <p>SQL com JOIN e funções de janela; limpeza conferida por gabarito.</p>
-      <div class="chips ciano"><span>SQL</span><span>pandas</span><span>Qualidade</span></div>
+      <p>Features em SQL com funções de janela, Pipeline sem vazamento e limpeza conferida por gabarito.
+      AUC 0,795 no teste, contra baseline.</p>
+      <div class="chips ciano"><span>SQL</span><span>scikit-learn</span><span>Crédito</span></div>
     </div>
     <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h4>
-      <p>5 milhões de transações: das 100 de maior risco, 98 eram lavagem.</p>
-      <div class="chips ciano"><span>Grande volume</span><span>XGBoost</span><span>Docker</span></div>
+      <h4><a href="https://github.com/gaab-braga/chatbot-whatsapp">chatbot-whatsapp</a></h4>
+      <p>RAG com embeddings e FAISS: busca avaliada em 25 perguntas (80% top-3), passagem para humano e
+      39 testes.</p>
+      <div class="chips ciano"><span>RAG</span><span>FAISS</span><span>LLM</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
+      <p>Teste t e d de Cohen entre grupos de criativos e modelos de ROAS com CV de 5 dobras. Dashboard em Dash.</p>
+      <div class="chips ciano"><span>Inferência</span><span>Regressão</span><span>Dash</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/marketing-analytics-agent">marketing-analytics-agent</a></h4>
+      <p>Agente com Gemini que planeja, executa e revisa análises em pandas a partir de perguntas em português.</p>
+      <div class="chips ciano"><span>LLM</span><span>Agentes</span><span>Gemini</span></div>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="rotulo">// credenciais</div>
-  <h2>Certificações e cursos</h2>
   <div class="grade g3">
-    <div class="cartao cert"><div class="selo">USP</div><div>
-      <small>Poli-USP · ago 2026</small>
-      <strong>Data Science Aplicado à Finanças</strong></div></div>
-    <div class="cartao cert"><div class="selo">MS</div><div>
-      <small>Microsoft · out 2026</small>
-      <strong>Microsoft Azure Machine Learning</strong><em>2 cursos</em></div></div>
-    <div class="cartao cert"><div class="selo">PA</div><div>
-      <small>Preditiva · 2024–25</small>
-      <strong>Formação em Data Science</strong><em>5 cursos · 250+ h</em></div></div>
-    <div class="cartao cert"><div class="selo">IBM</div><div>
-      <small>IBM · fev 2025</small>
-      <strong><a href="https://coursera.org/verify/O4G4AV7AEBNU">ETL and Data Pipelines with Shell, Airflow and Kafka</a></strong></div></div>
-    <div class="cartao cert"><div class="selo">ML</div><div>
-      <small>Stanford e DeepLearning.AI · Coursera</small>
-      <strong><a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">Machine Learning Specialization</a></strong><em>concluída · 3 cursos · fev 2025</em></div></div>
-    <div class="cartao cert"><div class="selo">DL</div><div>
-      <small>DeepLearning.AI · Coursera</small>
-      <strong><a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">Deep Learning Specialization</a></strong><em>concluída · 5 cursos · mai 2025</em></div></div>
+    <div class="cartao"><h3>Formação</h3>
+      <p><b>Bacharelado em Engenharia de Software</b> · IESB · previsão dez/2027</p></div>
+    <div class="cartao"><h3>Prêmios</h3>
+      <p><b>Hackathon IDP (CTF)</b>: medalha de prata, 2024 · Menção honrosa na OBMEP e na OMDF</p></div>
+    <div class="cartao"><h3>Idiomas</h3>
+      <p><b>Português</b> nativo · <b>Inglês</b> técnico (leitura de documentação)</p></div>
   </div>
-  <ul class="lista-mini">
-    <li>IA Generativa · IESB · 2025</li>
-    <li>Santander Tech+ Data Science · Ada · 11 h</li>
-    <li>MySQL · Curso em Vídeo · 40 h</li>
-    <li>Microsoft Copilot · DataCamp</li>
-    <li>IA e Produtividade · Google / Santander</li>
-  </ul>
 </section>
 
 <footer>
