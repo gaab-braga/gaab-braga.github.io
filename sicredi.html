@@ -17,7 +17,7 @@
 
 <header>
   <h1>Gabriel Braga</h1>
-  <p class="cargo">Analista de dados · Automação e IA generativa · Risco de crédito · Brasília, DF</p>
+  <p class="cargo">Data Scientist · Machine learning e IA generativa · Risco de crédito · Brasília, DF</p>
   <p class="contatos">
     <a href="mailto:gafebraga@gmail.com">gafebraga@gmail.com</a>
     <a href="https://github.com/gaab-braga">github.com/gaab-braga</a>
@@ -28,7 +28,7 @@
 
 <section>
   <h2>Resumo</h2>
-  <p>Trabalho com dados há quase dois anos desenvolvendo soluções de automação, análise de dados e IA que aumentam a eficiência e a qualidade das entregas. Comecei no Itamaraty, automatizando processos com Python e Power Automate e criando dashboards em Power BI. Hoje, numa empresa de tecnologia em seguros, estruturei e integrei do zero os dados financeiros num pipeline testado que alimenta a DRE gerencial e apoia a tomada de decisão da diretoria. Desenvolvo agentes de IA e aplicações com LLMs, e tenho projetos de risco de crédito e de prevenção à lavagem de dinheiro com SQL e Python.</p>
+  <p>Trabalho com dados há quase dois anos, com foco em machine learning e IA aplicados a risco de cliente. Numa empresa de tecnologia em seguros, mantenho em produção um modelo preditivo de churn de segurados, cujas ações reduziram o cancelamento em 15%, e o pipeline testado que integra os dados financeiros da DRE gerencial. Tenho projetos de risco de crédito e de prevenção à lavagem de dinheiro com feature engineering em SQL, validação sem vazamento, calibração e deploy via API, e desenvolvo agentes de IA e aplicações com LLMs. Comecei com estágio em dados no Itamaraty, automatizando processos com Python e Power Automate.</p>
 </section>
 
 <section>
@@ -41,6 +41,7 @@
     </div>
     <p class="nota">Empresa de tecnologia em seguros (Insurance as a Service).</p>
     <ul>
+      <li>Criei e mantenho em produção o modelo preditivo de churn dos segurados que chegam pelas operações, com score recorrente, segmentação e painel para as áreas: as ações guiadas por ele reduziram o churn em 15%.</li>
       <li>Desenvolvi em Python o pipeline que estrutura e integra os dados da DRE gerencial, com rateios e publicação no Power BI: o relatório que levava uma tarde fica disponível na hora para diretoria e gestores, por produto, cliente e vertical.</li>
       <li>Garanti a qualidade das entregas com testes automatizados: 17.280 células por ano conferidas contra a planilha oficial a cada fechamento.</li>
       <li>Propus e montei o forecast da DRE com método escolhido por linha via backtest (WAPE e MASE contra baseline ingênuo); o gradient boosting perdeu em 8 de 8 linhas. Os ajustes das áreas ficam registrados.</li>
@@ -55,6 +56,7 @@
       <h3>Analista de Dados · Ministério das Relações Exteriores</h3>
       <span class="data">abr/2025 – fev/2026</span>
     </div>
+    <p class="nota">Estágio em dados.</p>
     <ul>
       <li>Automatizei processos com Python e Power Automate: SLA de atendimento de 3 dias para 4 horas.</li>
       <li>Construí dashboards de execução orçamentária em Power BI (DAX) para a chefia de contabilidade (COF): o relatório de 4 dias passou a sair em minutos.</li>
@@ -78,12 +80,12 @@
 
   <article>
     <h3><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h3>
-    <p>Risco de crédito para associados de uma cooperativa (inadimplência de 90 dias ou mais em 6 meses): extração e integração em SQL, limpeza com pandas e pipeline do scikit-learn sem vazamento, com gabarito para conferir a limpeza de uma base sintética. No teste: AUC 0,795, Gini 0,59 e KS 0,44.</p>
+    <p>Risco de crédito para associados de uma cooperativa (inadimplência de 90 dias ou mais em 6 meses): feature engineering em SQL com funções de janela, limpeza com pandas e pipeline do scikit-learn sem vazamento, com gabarito para conferir a limpeza de uma base sintética. No teste: AUC 0,795, Gini 0,59 e KS 0,44.</p>
   </article>
 
   <article>
     <h3><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h3>
-    <p>Prevenção à lavagem de dinheiro em 5 milhões de transações (base pública IBM HI-Small). XGBoost com validação temporal: PR-AUC 0,389 (o acaso daria 0,002); das 100 transações de maior risco, 98 eram lavagem. Produto analítico com FastAPI, Docker e CI.</p>
+    <p>Prevenção à lavagem de dinheiro em 5 milhões de transações (base pública IBM HI-Small, 0,1% de positivos): features de rede e de janelas de tempo, XGBoost com Optuna e validação temporal, calibração e threshold pelo custo de cada erro. Produto analítico com API em FastAPI, Docker e CI.</p>
   </article>
 
   <article>
@@ -129,7 +131,7 @@
       <div class="linha"><span><b>Data Science Aplicado à Finanças</b> · Escola Politécnica da USP</span><span class="data">ago/2026</span></div>
     </li>
     <li>
-      <div class="linha"><span><b>Deep Learning Specialization</b> · DeepLearning.AI (Coursera) · 5 cursos · <a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">certificado</a><span class="so-web"> · <a href="https://github.com/gaab-braga/DeepLearning-Specialization">exercícios</a></span></span><span class="data">mai/2025</span></div>
+      <div class="linha"><span><b>Deep Learning Specialization</b> · DeepLearning.AI (Coursera) · concluída · 5 cursos · <a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">certificado</a><span class="so-web"> · <a href="https://github.com/gaab-braga/DeepLearning-Specialization">exercícios</a></span></span><span class="data">mai/2025</span></div>
       <ul class="so-web">
         <li>Neural Networks and Deep Learning · mar/2025</li>
         <li>Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization · mar/2025</li>
@@ -139,7 +141,7 @@
       </ul>
     </li>
     <li>
-      <div class="linha"><span><b>Machine Learning Specialization</b> · Stanford e DeepLearning.AI (Coursera) · 3 cursos · <a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">certificado</a><span class="so-web"> · <a href="https://github.com/gaab-braga/ML-Specialization">exercícios</a></span></span><span class="data">fev/2025</span></div>
+      <div class="linha"><span><b>Machine Learning Specialization</b> · Stanford e DeepLearning.AI (Coursera) · concluída · 3 cursos · <a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">certificado</a><span class="so-web"> · <a href="https://github.com/gaab-braga/ML-Specialization">exercícios</a></span></span><span class="data">fev/2025</span></div>
       <ul class="so-web">
         <li>Supervised Machine Learning: Regression and Classification · jan/2025</li>
         <li>Advanced Learning Algorithms · fev/2025</li>
@@ -188,9 +190,9 @@
     <li><b>Dados e BI:</b> SQL e PostgreSQL, Python (pandas, NumPy), Power BI e DAX, Excel, Power Query e VBA</li>
     <li><b>IA generativa:</b> agentes de IA, LLMs (Gemini, OpenAI, Claude), RAG e tool calling</li>
     <li><b>Automação:</b> Python, Power Automate, VBA e pipelines com testes automatizados</li>
-    <li><b>Modelos:</b> scikit-learn, XGBoost, TensorFlow, backtest e validação temporal</li>
+    <li><b>Machine learning:</b> scikit-learn, XGBoost, Optuna, SHAP, TensorFlow, feature engineering, calibração, backtest e validação temporal</li>
     <li><b>Engenharia:</b> Git, pytest, FastAPI, Docker, GitHub Actions</li>
-    <li><b>Idiomas:</b> português nativo, inglês com fluência profissional</li>
+    <li><b>Idiomas:</b> português nativo, inglês técnico (leitura de documentação)</li>
   </ul>
 </section>
 
