@@ -1,14 +1,27 @@
 # gaab-braga.github.io
 
-Currículo de Gabriel Braga (Data Scientist · ML Engineer), publicado no GitHub Pages em
-https://gaab-braga.github.io.
+Currículos de Gabriel Braga, publicados no GitHub Pages em https://gaab-braga.github.io.
 
-Página estática em HTML e CSS, sem framework. O PDF (`curriculo.pdf`, A4, 2 páginas) é gerado a partir
-do `index.html` pela impressão do navegador (Ctrl+P → Salvar como PDF, com gráficos de fundo).
+Páginas estáticas em HTML e CSS, sem framework. Cada versão existe em dois modelos:
 
-## Versões
+- **moderno** (escuro e ciano, PDF A4 de 2 páginas);
+- **clássico** (fundo branco, `style.css`, PDF de 1 página).
 
-- `main`: currículo de Data Scientist · ML Engineer (versão ativa no site).
-- `vaga/analista-dados-ia`: versão para a vaga de Analista de Dados e IA (`dados-ia.html` e `curriculo-dados-ia.pdf`).
-- `vaga/sicredi-risco-credito`: versão para a vaga do Sicredi (`sicredi.html`).
-- `arquivo/site-anterior-2026-11`: o site que estava no ar até nov/2026 (FP&A), com `ia.html` e `style.css`.
+Os PDFs saem da impressão do navegador (Ctrl+P → Salvar como PDF, com gráficos de fundo).
+
+## O que está no ar
+
+A `main` mostra a versão escolhida da vez em `index.html` (PDF em `curriculo.pdf`).
+Hoje: **moderno da vaga de Analista de Dados (Ciência de Dados / ML / Gen AI)**.
+
+## Versões e onde ficam
+
+| Versão | Branch | Moderno | Clássico |
+|---|---|---|---|
+| Analista de Dados · Ciência de Dados / ML / Gen AI | `vaga/analista-dados-ia` | `dados-ia.html` | `dados-ia-classico.html` |
+| Data Scientist · ML Engineer | `perfil/ds-mle` | `ds-mle.html` | `ds-mle-classico.html` |
+| Sicredi (risco de crédito) | `vaga/sicredi-risco-credito` | `sicredi-moderno.html` | `sicredi.html` |
+| Site anterior (FP&A, até nov/2026) | `arquivo/site-anterior-2026-11` | – | `index.html` |
+
+Para trocar o que está no ar: copiar o HTML moderno (ou clássico, com o `style.css`) da branch para o
+`index.html` da `main` e gerar o `curriculo.pdf` de novo.
