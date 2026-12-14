@@ -1,14 +1,22 @@
 # gaab-braga.github.io
 
-Currículo de Gabriel Braga (Data Scientist · ML Engineer), publicado no GitHub Pages em
-https://gaab-braga.github.io.
+Currículo de Gabriel Braga, publicado no GitHub Pages em https://gaab-braga.github.io.
 
-Página estática em HTML e CSS, sem framework. O PDF (`curriculo.pdf`, A4, 2 páginas) é gerado a partir
-do `index.html` pela impressão do navegador (Ctrl+P → Salvar como PDF, com gráficos de fundo).
+Página estática em HTML e CSS, sem framework.
 
-## Versões
+## Esta branch
 
-- `main`: currículo de Data Scientist · ML Engineer (versão ativa no site).
-- `vaga/analista-dados-ia`: versão para a vaga de Analista de Dados e IA (`dados-ia.html` e `curriculo-dados-ia.pdf`).
-- `vaga/sicredi-risco-credito`: versão para a vaga do Sicredi (`sicredi.html`).
-- `arquivo/site-anterior-2026-11`: o site que estava no ar até nov/2026 (FP&A), com `ia.html` e `style.css`.
+`vaga/ths-cientista-dados`: versão para a vaga de Cientista de Dados Júnior (THS Tecnologia, projeto Sebrae),
+no modelo clássico: `ths.html` com `style.css`, PDF de 1 página em `curriculo-ths.pdf`.
+Parte da versão Data Scientist · ML Engineer (`perfil/ds-mle`), com o foco em estatística:
+análise exploratória, regressão, clusterização, testes de hipótese e automação de análises recorrentes.
+
+O PDF sai da impressão do navegador (botão "Salvar em PDF" ou Ctrl+P).
+
+## Outras versões
+
+- `main`: a versão que está no ar.
+- `perfil/ds-mle`: Data Scientist · ML Engineer.
+- `vaga/analista-dados-ia`: vaga de Analista de Dados e IA.
+- `vaga/sicredi-risco-credito`: vaga do Sicredi.
+- `arquivo/site-anterior-2026-11`: o site que estava no ar até nov/2026 (FP&A).
