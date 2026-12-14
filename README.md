@@ -12,7 +12,7 @@ Os PDFs saem da impressão do navegador (Ctrl+P → Salvar como PDF, com gráfic
 ## O que está no ar
 
 A `main` mostra a versão escolhida da vez em `index.html` (PDF em `curriculo.pdf`).
-Hoje: **moderno da vaga de Analista de Dados (Ciência de Dados / ML / Gen AI)**.
+Hoje: **moderno da vaga de Cientista de Dados Júnior (THS)**.
 
 ## Versões e onde ficam
 
@@ -20,6 +20,7 @@ Hoje: **moderno da vaga de Analista de Dados (Ciência de Dados / ML / Gen AI)**
 |---|---|---|---|
 | Analista de Dados · Ciência de Dados / ML / Gen AI | `vaga/analista-dados-ia` | `dados-ia.html` | `dados-ia-classico.html` |
 | Data Scientist · ML Engineer | `perfil/ds-mle` | `ds-mle.html` | `ds-mle-classico.html` |
+| Cientista de Dados Júnior (THS) | `vaga/ths-cientista-dados` | `ths-moderno.html` | `ths.html` |
 | Sicredi (risco de crédito) | `vaga/sicredi-risco-credito` | `sicredi-moderno.html` | `sicredi.html` |
 | Site anterior (FP&A, até nov/2026) | `arquivo/site-anterior-2026-11` | – | `index.html` |
 
