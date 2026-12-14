@@ -7,7 +7,11 @@ Página estática em HTML e CSS, sem framework.
 ## Esta branch
 
 `vaga/ths-cientista-dados`: versão para a vaga de Cientista de Dados Júnior (THS Tecnologia, projeto Sebrae),
-no modelo clássico: `ths.html` com `style.css`, PDF de 1 página em `curriculo-ths.pdf`.
+nos dois modelos:
+
+- **moderno** (escuro e ciano): `ths-moderno.html`, PDF A4 de 2 páginas em `curriculo-ths-moderno.pdf`;
+- **clássico** (fundo branco): `ths.html` com `style.css`, PDF de 1 página em `curriculo-ths.pdf`.
+
 Parte da versão Data Scientist · ML Engineer (`perfil/ds-mle`), com o foco em estatística:
 análise exploratória, regressão, clusterização, testes de hipótese e automação de análises recorrentes.
 
