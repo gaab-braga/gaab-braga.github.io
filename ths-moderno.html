@@ -174,44 +174,51 @@ públicas, como os microdados da PNS (IBGE).</p>
 
 <div class="numeros">
   <div><b>−15%</b><span>churn de segurados com<br>modelo em produção</span></div>
-  <div><b>43 mil</b><span>idosos da PNS com<br>peso amostral</span></div>
-  <div><b>5 mi</b><span>transações modeladas<br>com split temporal</span></div>
+  <div><b>98 de 100</b><span>maiores alertas eram<br>lavagem de verdade</span></div>
+  <div><b>4 dias → min</b><span>relatório de orçamento<br>automatizado</span></div>
   <div><b>600+</b><span>testes no pipeline de<br>dados em produção</span></div>
 </div>
 
 <section>
-  <div class="rotulo">// ciclo de análise</div>
-  <h2>Da pergunta ao resultado</h2>
+  <div class="rotulo">// em produção</div>
+  <h2>Modelos e dados que mantenho no ar</h2>
   <div class="grade g3">
     <div class="cartao">
-      <h3>Exploração e mineração</h3>
-      <p><b>Análise exploratória</b> em pandas e <b>SQL com funções de janela</b>; grandes volumes de fontes
-      diferentes, como <b>5 milhões de transações</b> e os microdados do IBGE.</p>
+      <h3>Churn de segurados</h3>
+      <p>Modelo preditivo com <b>score recorrente</b>, segmentação e painel para as áreas: as ações
+      guiadas por ele <b>reduziram o churn em 15%</b>.</p>
     </div>
     <div class="cartao">
-      <h3>Modelos estatísticos</h3>
-      <p><b>Regressão</b> linear, Ridge e logística, com odds ratio, intervalo de confiança e p-valor;
-      testes t, qui-quadrado e log-rank; <b>bootstrap</b> e <b>peso amostral</b>.</p>
+      <h3>Pipeline da DRE</h3>
+      <p>Pipeline em Python publicado no Power BI, com <b>600+ testes</b> que conferem 17.280 células por
+      ano contra a fonte oficial <b>a cada fechamento</b>.</p>
     </div>
     <div class="cartao">
-      <h3>Machine learning</h3>
-      <p>Random forest, <b>XGBoost e LightGBM</b>; tuning com Optuna, desbalanceamento extremo,
-      <b>calibração</b> e interpretação com <b>SHAP</b>.</p>
+      <h3>Forecast da DRE</h3>
+      <p>Método escolhido por linha via <b>backtest</b> (WAPE e MASE), sempre contra um baseline: fica o
+      que prevê melhor, não o mais complexo.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rotulo">// ciclo de ciência de dados</div>
+  <h2>Do dado ao modelo em produção</h2>
+  <div class="grade g3">
+    <div class="cartao">
+      <h3>Exploração e estatística</h3>
+      <p><b>Análise exploratória</b> e SQL com funções de janela; <b>regressão</b> com odds ratio e
+      p-valor, testes de hipótese, <b>clusterização</b> e peso amostral.</p>
     </div>
     <div class="cartao">
-      <h3>Clusterização e perfis</h3>
-      <p><b>K-Means</b> com 4 perfis de idosos na PNS; <b>segmentação</b> dos segurados no modelo de churn
-      em produção.</p>
+      <h3>Modelagem e validação</h3>
+      <p>Logística, random forest e <b>XGBoost</b>; CV estratificada, <b>split temporal</b> e previsão fora
+      da dobra, sempre contra baseline; calibração e SHAP.</p>
     </div>
     <div class="cartao">
-      <h3>Validação</h3>
-      <p><b>CV estratificada</b>, <b>split temporal</b> e previsão fora da dobra, sempre contra baseline;
-      forecast escolhido por <b>backtest</b> (WAPE, MASE).</p>
-    </div>
-    <div class="cartao">
-      <h3>Automação e relatórios</h3>
-      <p>Pipeline com <b>600+ testes</b>, relatórios recorrentes de <b>2 dias úteis para uma tarde</b>
-      e resultados em <b>Power BI</b> para a diretoria.</p>
+      <h3>MLOps</h3>
+      <p>Do notebook ao código: <b>API em FastAPI</b>, <b>Docker</b>, <b>CI no GitHub Actions</b>, model card,
+      testes automatizados e métricas recalculáveis por script.</p>
     </div>
   </div>
 </section>
@@ -258,13 +265,6 @@ públicas, como os microdados da PNS (IBGE).</p>
       <small>Microsoft · out 2026</small>
       <strong>Microsoft Azure Machine Learning</strong><em>2 cursos</em></div></div>
   </div>
-  <ul class="lista-mini">
-    <li>IA Generativa · IESB · 2025</li>
-    <li>Santander Tech+ Data Science · Ada · 11 h</li>
-    <li>MySQL · Curso em Vídeo · 40 h</li>
-    <li>Microsoft Copilot · DataCamp</li>
-    <li>IA e Produtividade · Google / Santander</li>
-  </ul>
 </section>
 
 </div>
@@ -285,8 +285,8 @@ públicas, como os microdados da PNS (IBGE).</p>
         <li>Criei e mantenho em produção o <b>modelo preditivo de churn</b> dos segurados que chegam pelas
           operações, com score recorrente, segmentação e painel para as áreas: as ações guiadas por ele
           <b>reduziram o churn em 15%</b>.</li>
-        <li>Montei o <b>forecast da DRE</b> com o método escolhido por linha via <b>backtest</b> (WAPE e MASE contra
-          baseline ingênuo): o gradient boosting perdeu em 8 de 8 linhas e ficou de fora.</li>
+        <li>Montei o <b>forecast da DRE</b> comparando machine learning com métodos simples por <b>backtest</b>
+          (WAPE e MASE): fiquei com o que prevê melhor em cada linha, e o gradient boosting não venceu em nenhuma das 8.</li>
         <li>Construí do zero o <b>pipeline de dados em Python</b> da DRE gerencial, publicado no Power BI, com
           <b>mais de 600 testes</b> que conferem 17.280 células por ano contra a fonte oficial.</li>
         <li><b>Automatizei relatórios recorrentes</b> de estoque (XML de NF-e) e de pagamentos, de 2 dias úteis
@@ -321,43 +321,43 @@ públicas, como os microdados da PNS (IBGE).</p>
 
 <section>
   <div class="rotulo">// portfólio</div>
-  <h2>Projetos de estatística e machine learning</h2>
+  <h2>Projetos no GitHub</h2>
   <div class="grade g3">
     <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/envelhecimento-ativo-pns2019">envelhecimento-ativo-pns2019</a></h4>
-      <p>Microdados da PNS 2019 (IBGE): médias com peso amostral e bootstrap, K-Means com 4 perfis
-      e random forest com SHAP (AUC 0,849).</p>
-      <div class="chips ciano"><span>Peso amostral</span><span>K-Means</span><span>SHAP</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/hr-attrition-analytics">hr-attrition-analytics</a></h4>
-      <p>Regressão logística com odds ratio, intervalo de confiança e p-valor; três classificadores com CV
-      estratificada; log-rank e Kaplan-Meier. AUC 0,816.</p>
-      <div class="chips ciano"><span>Regressão</span><span>Inferência</span><span>Sobrevivência</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
-      <p>Teste t e d de Cohen entre grupos de criativos; regressão Ridge para o ROAS (R² de 0,34 em CV de 5
-      dobras), que empatou com os modelos de árvore.</p>
-      <div class="chips ciano"><span>Testes de hipótese</span><span>Ridge</span><span>CV</span></div>
-    </div>
-    <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h4>
-      <p>5 milhões de transações com 0,1% de positivos: XGBoost com Optuna e split temporal, calibração e
-      threshold por custo; API em FastAPI, Docker e CI.</p>
-      <div class="chips ciano"><span>XGBoost</span><span>Optuna</span><span>FastAPI</span></div>
+      <p>Score de risco para 5 milhões de transações (0,18% de lavagem): das 100 com maior score, 98 eram
+      lavagem. Do notebook à produção: API, Docker, CI e model card.</p>
+      <div class="chips ciano"><span>XGBoost</span><span>FastAPI</span><span>Docker</span><span>CI</span></div>
     </div>
     <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h4>
-      <p>Features em SQL com funções de janela, Pipeline sem vazamento e limpeza conferida por gabarito.
-      AUC 0,795 no teste, contra baseline.</p>
-      <div class="chips ciano"><span>SQL</span><span>scikit-learn</span><span>Crédito</span></div>
+      <p>Risco de crédito PF do SQL ao modelo, com Pipeline sem vazamento: AUC 0,795, Gini 0,59 e KS 0,44.
+      A limpeza é conferida por gabarito, e a checagem reprova código errado.</p>
+      <div class="chips ciano"><span>SQL</span><span>scikit-learn</span><span>Risco de crédito</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/hr-attrition-analytics">hr-attrition-analytics</a></h4>
+      <p>Por que as pessoas saem? Regressão logística com odds ratio e p-valor e curvas de sobrevivência:
+      quem faz hora extra sai quase 3 vezes mais (30,5% contra 10,4%). AUC 0,816.</p>
+      <div class="chips ciano"><span>Regressão</span><span>Inferência</span><span>Sobrevivência</span></div>
     </div>
     <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/chatbot-whatsapp">chatbot-whatsapp</a></h4>
       <p>RAG com embeddings e FAISS: busca avaliada em 25 perguntas (80% top-3), passagem para humano e
       39 testes.</p>
       <div class="chips ciano"><span>RAG</span><span>FAISS</span><span>LLM</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
+      <p>Teste t e d de Cohen entre grupos de criativos; regressão Ridge para o ROAS (R² de 0,34 em CV):
+      empatou com os modelos de árvore, então o simples bastou.</p>
+      <div class="chips ciano"><span>Testes de hipótese</span><span>Ridge</span><span>CV</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/envelhecimento-ativo-pns2019">envelhecimento-ativo-pns2019</a></h4>
+      <p>Microdados da PNS 2019 (IBGE) com peso amostral: as 9 UFs do Nordeste têm os menores índices de
+      envelhecimento ativo. K-Means com 4 perfis e SHAP.</p>
+      <div class="chips ciano"><span>Peso amostral</span><span>K-Means</span><span>SHAP</span></div>
     </div>
   </div>
 </section>
