@@ -3,17 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Braga · Cientista de Dados</title>
-<meta name="description" content="Currículo de Gabriel Braga, cientista de dados: análise exploratória, modelos estatísticos, regressão, clusterização e machine learning em Python e SQL.">
+<title>Gabriel Braga · Machine Learning e Deep Learning</title>
+<meta name="description" content="Currículo de Gabriel Braga: engenharia de dados, machine learning e deep learning com Python, SQL e PySpark, de pipelines a modelos em produção.">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Gabriel Braga · Cientista de Dados">
-<meta property="og:description" content="Análise exploratória, modelos estatísticos e machine learning em Python e SQL, com automação de análises recorrentes.">
+<meta property="og:title" content="Gabriel Braga · Machine Learning e Deep Learning">
+<meta property="og:description" content="Pipelines de dados, machine learning em produção e deep learning com Python, SQL e PySpark.">
 <meta property="og:url" content="https://gaab-braga.github.io/">
 <meta property="og:locale" content="pt_BR">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=block" rel="stylesheet">
 <style>
+/* Fontes estáticas (um arquivo por peso): fonte variável vira Type 3 no PDF do Chrome. */
+@font-face { font-family: 'Inter'; font-weight: 300; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/inter@5.2.8/files/inter-latin-300-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/inter@5.2.8/files/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 500; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/inter@5.2.8/files/inter-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/inter@5.2.8/files/inter-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 700; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/inter@5.2.8/files/inter-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.2.8/files/jetbrains-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 700; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.2.8/files/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
 :root {
   --bg: #0a0e14; --bg2: #0f1521; --bg3: #151c2b;
   --borda: #1e2d45; --borda2: #243450;
@@ -158,67 +163,53 @@ footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--borda)
     <a href="mailto:gafebraga@gmail.com">gafebraga@gmail.com</a>
     <a href="https://www.linkedin.com/in/gabrielfebraga">in/gabrielfebraga</a>
     <a href="https://github.com/gaab-braga">github.com/gaab-braga</a>
-    <span>Brasília, DF</span>
     <a class="so-tela pdf" href="curriculo.pdf" download>PDF ↓</a>
   </span>
 </div>
 
-<div class="etiqueta">Cientista de Dados</div>
+<div class="etiqueta">Objetivo: Engenheiro de Machine Learning e Deep Learning</div>
 <h1>Gabriel <span>Braga</span></h1>
-<p class="cargo">Modelos estatísticos e machine learning · Python e SQL · automação de análises</p>
-<p class="resumo">Trabalho com dados há quase dois anos, da <b>análise exploratória</b> a <b>modelos estatísticos</b>
-e de <b>machine learning</b>, em Python e SQL. Numa empresa de tecnologia em seguros, mantenho em produção o
-<b>modelo de churn de segurados</b>, cujas ações reduziram o cancelamento em 15%, e <b>automatizei análises
-recorrentes</b>. Nos projetos, aplico <b>regressão</b>, <b>clusterização</b> e <b>testes de hipótese</b> a bases
-públicas, como os microdados da PNS (IBGE).</p>
+<p class="cargo">Engenharia de dados · machine learning em produção · Python, SQL e PySpark</p>
+<p class="resumo">Trabalho com dados há quase dois anos, criando <b>pipelines</b> e <b>modelos em produção</b>. Numa empresa de
+tecnologia em seguros, construí do zero o <b>pipeline em Python que consolida a DRE gerencial</b>, com mais de 600 testes, e
+mantenho o <b>modelo de churn</b> cujas ações reduziram o cancelamento em 15%. Nos projetos, trabalhei com 5 milhões de
+transações em <b>XGBoost</b>, ETL em <b>PySpark</b> e PostgreSQL em camadas. Concluí a especialização em <b>deep learning</b> da
+DeepLearning.AI (TensorFlow).</p>
 
 <div class="numeros">
-  <div><b>−15%</b><span>churn de segurados com<br>modelo em produção</span></div>
-  <div><b>98 de 100</b><span>maiores alertas eram<br>lavagem de verdade</span></div>
-  <div><b>4 dias → min</b><span>relatório de orçamento<br>automatizado</span></div>
   <div><b>600+</b><span>testes no pipeline de<br>dados em produção</span></div>
+  <div><b>−15%</b><span>churn de segurados com<br>modelo em produção</span></div>
+  <div><b>5 mi</b><span>transações em projeto<br>(base sintética da IBM)</span></div>
+  <div><b>4 dias → min</b><span>relatório de orçamento<br>automatizado</span></div>
 </div>
 
 <section>
-  <div class="rotulo">// em produção</div>
-  <h2>Modelos e dados que mantenho no ar</h2>
+  <div class="rotulo">// do dado ao modelo</div>
+  <h2>Engenharia de dados e de machine learning</h2>
   <div class="grade g3">
     <div class="cartao">
-      <h3>Churn de segurados</h3>
-      <p>Modelo preditivo com <b>score recorrente</b>, segmentação e painel para as áreas: as ações
-      guiadas por ele <b>reduziram o churn em 15%</b>.</p>
+      <h3>Pipelines de dados</h3>
+      <p>Pipeline da DRE em Python, <b>em produção</b> e publicado no Power BI; planilhas, exports de sistemas e XML de notas fiscais viram <b>bases únicas</b>.</p>
     </div>
     <div class="cartao">
-      <h3>Pipeline da DRE</h3>
-      <p>Pipeline em Python publicado no Power BI, com <b>600+ testes</b> que conferem 17.280 células por
-      ano contra a fonte oficial <b>a cada fechamento</b>.</p>
+      <h3>Arquitetura e modelagem</h3>
+      <p><b>Arquitetura medallion</b> (bronze, silver e gold) em PostgreSQL e modelagem em <b>star schema</b>; SQL com funções de janela.</p>
     </div>
     <div class="cartao">
-      <h3>Forecast da DRE</h3>
-      <p>Método escolhido por linha via <b>backtest</b> (WAPE e MASE), sempre contra um baseline: fica o
-      que prevê melhor, não o mais complexo.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="rotulo">// ciclo de ciência de dados</div>
-  <h2>Do dado ao modelo em produção</h2>
-  <div class="grade g3">
-    <div class="cartao">
-      <h3>Exploração e estatística</h3>
-      <p><b>Análise exploratória</b> e SQL com funções de janela; <b>regressão</b> com odds ratio e
-      p-valor, testes de hipótese, <b>clusterização</b> e peso amostral.</p>
+      <h3>Governança e qualidade</h3>
+      <p>Critérios <b>documentados e validados com as áreas</b>; 17.280 células por ano conferidas contra a <b>fonte oficial</b> a cada fechamento.</p>
     </div>
     <div class="cartao">
-      <h3>Modelagem e validação</h3>
-      <p>Logística, random forest e <b>XGBoost</b>; CV estratificada, <b>split temporal</b> e previsão fora
-      da dobra, sempre contra baseline; calibração e SHAP.</p>
+      <h3>Machine learning</h3>
+      <p><b>Churn em produção</b> com score recorrente; XGBoost com Optuna, <b>split temporal</b> e forecast por backtest, sempre contra baseline.</p>
     </div>
     <div class="cartao">
-      <h3>MLOps</h3>
-      <p>Do notebook ao código: <b>API em FastAPI</b>, <b>Docker</b>, <b>CI no GitHub Actions</b>, model card,
-      testes automatizados e métricas recalculáveis por script.</p>
+      <h3>Deep learning</h3>
+      <p>Rede neural de grafos em <b>PyTorch Geometric</b>, em projeto; especialização com exercícios em <b>TensorFlow</b>: CNN, LSTM e <b>Transformers</b>.</p>
+    </div>
+    <div class="cartao">
+      <h3>Deploy e monitoramento</h3>
+      <p><b>API em FastAPI</b>, Docker e CI no GitHub Actions; no projeto de AML, <b>alertas</b> de PR-AUC, latência e dados ausentes, com testes.</p>
     </div>
   </div>
 </section>
@@ -227,44 +218,49 @@ públicas, como os microdados da PNS (IBGE).</p>
   <div class="rotulo">// habilidades técnicas</div>
   <h2>Stack</h2>
   <div class="grade g3">
-    <div class="cartao"><h3>Estatística</h3>
-      <div class="chips"><span>Análise exploratória</span><span>Regressão</span><span>Clusterização</span><span>Testes de hipótese</span><span>Bootstrap</span><span>Sobrevivência</span></div></div>
+    <div class="cartao"><h3>Dados</h3>
+      <div class="chips"><span>Python</span><span>SQL</span><span>pandas</span><span>NumPy</span><span>PySpark</span></div></div>
+    <div class="cartao"><h3>Bancos e modelagem</h3>
+      <div class="chips"><span>PostgreSQL</span><span>SQL Server</span><span>Star schema</span><span>Dataverse</span></div></div>
     <div class="cartao"><h3>Machine learning</h3>
-      <div class="chips"><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>Optuna</span><span>SHAP</span><span>statsmodels</span></div></div>
-    <div class="cartao"><h3>Linguagens</h3>
-      <div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>R (básico)</span><span>SQL</span><span>Shell Linux</span></div></div>
-    <div class="cartao"><h3>Bancos e BI</h3>
-      <div class="chips"><span>PostgreSQL</span><span>SQL Server</span><span>Power BI</span><span>DAX</span></div></div>
-    <div class="cartao"><h3>Relatórios</h3>
-      <div class="chips"><span>LaTeX</span><span>Excel</span><span>Power Query</span><span>Power Automate</span></div></div>
-    <div class="cartao"><h3>Engenharia</h3>
-      <div class="chips"><span>Git</span><span>pytest</span><span>FastAPI</span><span>Docker</span></div></div>
+      <div class="chips"><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>Optuna</span><span>SHAP</span></div></div>
+    <div class="cartao"><h3>Deep learning</h3>
+      <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>CNN</span><span>LSTM</span><span>Transformers</span></div></div>
+    <div class="cartao"><h3>Engenharia de ML</h3>
+      <div class="chips"><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>pytest</span><span>Git</span></div></div>
+    <div class="cartao"><h3>BI e estudo</h3>
+      <div class="chips"><span>Power BI</span><span>DAX</span><span>Kafka (curso)</span><span>Airflow (curso)</span></div></div>
   </div>
 </section>
 
 <section>
   <div class="rotulo">// credenciais</div>
-  <h2>Certificações e cursos</h2>
+  <h2>Cursos e certificados</h2>
   <div class="grade g3">
-    <div class="cartao cert"><div class="selo">ML</div><div>
-      <small>Stanford e DeepLearning.AI · Coursera</small>
-      <strong><a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">Machine Learning Specialization</a></strong><em>concluída · 3 cursos · fev 2025</em></div></div>
     <div class="cartao cert"><div class="selo">DL</div><div>
       <small>DeepLearning.AI · Coursera</small>
-      <strong><a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">Deep Learning Specialization</a></strong><em>concluída · 5 cursos · mai 2025</em></div></div>
-    <div class="cartao cert"><div class="selo">USP</div><div>
-      <small>Poli-USP · ago 2026</small>
-      <strong>Data Science Aplicado à Finanças</strong></div></div>
+      <strong><a href="https://coursera.org/verify/specialization/1CIMVX8IUS8D">Deep Learning Specialization</a></strong><em>mai 2025</em></div></div>
+    <div class="cartao cert"><div class="selo">ML</div><div>
+      <small>Stanford e DeepLearning.AI</small>
+      <strong><a href="https://coursera.org/verify/specialization/RJ9FEWHG97LC">Machine Learning Specialization</a></strong><em>fev 2025</em></div></div>
     <div class="cartao cert"><div class="selo">IBM</div><div>
-      <small>IBM · fev 2025</small>
-      <strong><a href="https://coursera.org/verify/O4G4AV7AEBNU">ETL and Data Pipelines with Shell, Airflow and Kafka</a></strong></div></div>
-    <div class="cartao cert"><div class="selo">PA</div><div>
-      <small>Preditiva · 2024–25</small>
-      <strong>Formação em Data Science</strong><em>5 cursos · 250+ h</em></div></div>
+      <small>IBM · Coursera</small>
+      <strong><a href="https://coursera.org/verify/O4G4AV7AEBNU">ETL and Data Pipelines with Shell, Airflow and Kafka</a></strong><em>fev 2025</em></div></div>
     <div class="cartao cert"><div class="selo">MS</div><div>
-      <small>Microsoft · out 2026</small>
-      <strong>Microsoft Azure Machine Learning</strong><em>2 cursos</em></div></div>
+      <small>Microsoft · Coursera</small>
+      <strong>Microsoft Azure Machine Learning</strong><em>out 2026</em></div></div>
+    <div class="cartao cert"><div class="selo">BI</div><div>
+      <small>Preditiva Analytics</small>
+      <strong>Power BI para Análise de Dados</strong><em>12 h · ago 2024</em></div></div>
+    <div class="cartao cert"><div class="selo">USP</div><div>
+      <small>Poli-USP</small>
+      <strong>Data Science Aplicado à Finanças</strong><em>ago 2026</em></div></div>
   </div>
+  <ul class="lista-mini">
+    <li>Formação em Data Science · Preditiva</li>
+    <li>MySQL · Curso em Vídeo · 40 h</li>
+    <li>IA Generativa · IESB · 2025</li>
+  </ul>
 </section>
 
 </div>
@@ -285,25 +281,25 @@ públicas, como os microdados da PNS (IBGE).</p>
         <li>Criei e mantenho em produção o <b>modelo preditivo de churn</b> dos segurados que chegam pelas
           operações, com score recorrente, segmentação e painel para as áreas: as ações guiadas por ele
           <b>reduziram o churn em 15%</b>.</li>
-        <li>Montei o <b>forecast da DRE</b> comparando machine learning com métodos simples por <b>backtest</b>
-          (WAPE e MASE): fiquei com o que prevê melhor em cada linha, e o gradient boosting não venceu em nenhuma das 8.</li>
         <li>Construí do zero o <b>pipeline de dados em Python</b> da DRE gerencial, publicado no Power BI, com
           <b>mais de 600 testes</b> que conferem 17.280 células por ano contra a fonte oficial.</li>
+        <li>Desenvolvo e avalio agentes de IA para os fluxos internos: acerto de 83% para 92%, com 20% menos tokens.</li>
+        <li>Montei o <b>forecast da DRE</b> comparando machine learning com métodos simples por <b>backtest</b>
+          (WAPE e MASE): fiquei com o que prevê melhor em cada linha, e o gradient boosting não venceu em nenhuma das 8.</li>
         <li><b>Automatizei relatórios recorrentes</b> de estoque (XML de NF-e) e de pagamentos, de 2 dias úteis
           para uma tarde, e criei os painéis de metas usados pela diretoria.</li>
-        <li>Desenvolvo e avalio agentes de IA para os fluxos internos: acerto de 83% para 92%, com 20% menos tokens.</li>
       </ul>
     </div>
 
     <div class="emprego">
       <div class="quando">abr 2025 – fev 2026</div>
-      <h3>Analista de Dados</h3>
-      <div class="onde">Estágio em dados · Ministério das Relações Exteriores (Itamaraty)</div>
+      <h3>Analista de Dados (estágio)</h3>
+      <div class="onde">Ministério das Relações Exteriores (Itamaraty)</div>
       <ul>
         <li>Automatizei processos com Python e <b>Power Automate</b>: SLA de atendimento <b>de 3 dias para 4 horas</b>.</li>
         <li>Construí <b>dashboards de execução orçamentária em Power BI (DAX)</b> para a chefia de contabilidade:
           o relatório de 4 dias passou a sair <b>em minutos</b>.</li>
-        <li>Cuidei da <b>qualidade das bases</b> financeiras e contábeis com consultas SQL e modelos no Dataverse.</li>
+        <li>Tratei a <b>qualidade das bases</b> financeiras e contábeis com consultas SQL e modelos no Dataverse.</li>
       </ul>
     </div>
 
@@ -321,43 +317,38 @@ públicas, como os microdados da PNS (IBGE).</p>
 
 <section>
   <div class="rotulo">// portfólio</div>
-  <h2>Projetos no GitHub</h2>
+  <h2>Projetos</h2>
   <div class="grade g3">
     <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/aml-transaction-monitoring">aml-transaction-monitoring</a></h4>
-      <p>Score de risco para 5 milhões de transações (0,18% de lavagem): das 100 com maior score, 98 eram
-      lavagem. Do notebook à produção: API, Docker, CI e model card.</p>
-      <div class="chips ciano"><span>XGBoost</span><span>FastAPI</span><span>Docker</span><span>CI</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h4>
-      <p>Risco de crédito PF do SQL ao modelo, com Pipeline sem vazamento: AUC 0,795, Gini 0,59 e KS 0,44.
-      A limpeza é conferida por gabarito, e a checagem reprova código errado.</p>
-      <div class="chips ciano"><span>SQL</span><span>scikit-learn</span><span>Risco de crédito</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/hr-attrition-analytics">hr-attrition-analytics</a></h4>
-      <p>Por que as pessoas saem? Regressão logística com odds ratio e p-valor e curvas de sobrevivência:
-      quem faz hora extra sai quase 3 vezes mais (30,5% contra 10,4%). AUC 0,816.</p>
-      <div class="chips ciano"><span>Regressão</span><span>Inferência</span><span>Sobrevivência</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/chatbot-whatsapp">chatbot-whatsapp</a></h4>
-      <p>RAG com embeddings e FAISS: busca avaliada em 25 perguntas (80% top-3), passagem para humano e
-      39 testes.</p>
-      <div class="chips ciano"><span>RAG</span><span>FAISS</span><span>LLM</span></div>
-    </div>
-    <div class="cartao projeto">
-      <h4><a href="https://github.com/gaab-braga/meta-ads-creative-analytics">meta-ads-creative-analytics</a></h4>
-      <p>Teste t e d de Cohen entre grupos de criativos; regressão Ridge para o ROAS (R² de 0,34 em CV):
-      empatou com os modelos de árvore, então o simples bastou.</p>
-      <div class="chips ciano"><span>Testes de hipótese</span><span>Ridge</span><span>CV</span></div>
+      <p>Lavagem de dinheiro em 5 milhões de transações (base sintética da IBM), 0,1% positivas. Das 100 com maior score no teste, 98 eram lavagem. Também testei uma rede neural de grafos. API, Docker e CI.</p>
+      <div class="chips ciano"><span>XGBoost</span><span>PyTorch</span><span>Docker</span></div>
     </div>
     <div class="cartao projeto">
       <h4><a href="https://github.com/gaab-braga/envelhecimento-ativo-pns2019">envelhecimento-ativo-pns2019</a></h4>
-      <p>Microdados da PNS 2019 (IBGE) com peso amostral: as 9 UFs do Nordeste têm os menores índices de
-      envelhecimento ativo. K-Means com 4 perfis e SHAP.</p>
-      <div class="chips ciano"><span>Peso amostral</span><span>K-Means</span><span>SHAP</span></div>
+      <p>ETL em PySpark e em pandas dos microdados da PNS (IBGE): 293 mil registros, regras comuns e testes contra o dicionário oficial. K-Means e SHAP.</p>
+      <div class="chips ciano"><span>PySpark</span><span>ETL</span><span>SHAP</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4>Pipeline de DRE em camadas</h4>
+      <p>Projeto pessoal: do Excel ao PostgreSQL em arquitetura medallion: star schema, checagens de qualidade, registro de cada execução e API para consulta.</p>
+      <div class="chips ciano"><span>Medallion</span><span>PostgreSQL</span><span>FastAPI</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/credit-risk-pipeline">credit-risk-pipeline</a></h4>
+      <p>Risco de crédito do SQL ao modelo, com Pipeline sem vazamento e limpeza conferida por gabarito. AUC 0,795 no teste, contra baseline.</p>
+      <div class="chips ciano"><span>SQL</span><span>scikit-learn</span><span>Crédito</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/chatbot-whatsapp">chatbot-whatsapp</a></h4>
+      <p>RAG com embeddings e FAISS: busca avaliada em 25 perguntas (80% top-3), passagem para humano e 39 testes.</p>
+      <div class="chips ciano"><span>RAG</span><span>FAISS</span><span>LLM</span></div>
+    </div>
+    <div class="cartao projeto">
+      <h4><a href="https://github.com/gaab-braga/hr-attrition-analytics">hr-attrition-analytics</a></h4>
+      <p>Por que as pessoas saem? Regressão logística com odds ratio e p-valor e curvas de sobrevivência, com CV
+      estratificada. AUC 0,816.</p>
+      <div class="chips ciano"><span>Regressão</span><span>Inferência</span><span>scikit-learn</span></div>
     </div>
   </div>
 </section>
@@ -365,9 +356,9 @@ públicas, como os microdados da PNS (IBGE).</p>
 <section>
   <div class="grade g3">
     <div class="cartao"><h3>Formação</h3>
-      <p><b>Bacharelado em Engenharia de Software</b> · IESB · previsão dez/2027</p></div>
+      <p><b>Bacharelado em Engenharia de Software</b> · IESB · em andamento, previsão dez/2027</p></div>
     <div class="cartao"><h3>Prêmios</h3>
-      <p><b>Hackathon IDP (CTF)</b>: medalha de prata, 2024 · Menção honrosa na OBMEP e na OMDF</p></div>
+      <p><b>Hackathon IDP (CTF, segurança da informação)</b>: medalha de prata, 2024 · Menção honrosa na OBMEP e na OMDF</p></div>
     <div class="cartao"><h3>Idiomas</h3>
       <p><b>Português</b> nativo · <b>Inglês</b> técnico (leitura de documentação)</p></div>
   </div>
@@ -375,7 +366,7 @@ públicas, como os microdados da PNS (IBGE).</p>
 
 <footer>
   <span>gafebraga@gmail.com · linkedin.com/in/gabrielfebraga · github.com/gaab-braga</span>
-  <span>Brasília, DF · dez 2026</span>
+  <span>dez 2026</span>
 </footer>
 
 </div>

@@ -12,12 +12,13 @@ Os PDFs saem da impressão do navegador (Ctrl+P → Salvar como PDF, com gráfic
 ## O que está no ar
 
 A `main` mostra a versão escolhida da vez em `index.html` (PDF em `curriculo.pdf`).
-Hoje: **moderno da vaga de Cientista de Dados Júnior (THS)**.
+Hoje: **moderno da versão Machine Learning e Deep Learning (Engesoftware)**.
 
 ## Versões e onde ficam
 
 | Versão | Branch | Moderno | Clássico |
 |---|---|---|---|
+| Machine Learning e Deep Learning (Engesoftware) | `vaga/engesoftware-ml-dl` | `engesoftware-moderno.html` | `engesoftware.html` |
 | Analista de Dados · Ciência de Dados / ML / Gen AI | `vaga/analista-dados-ia` | `dados-ia.html` | `dados-ia-classico.html` |
 | Data Scientist · ML Engineer | `perfil/ds-mle` | `ds-mle.html` | `ds-mle-classico.html` |
 | Cientista de Dados Júnior (THS) | `vaga/ths-cientista-dados` | `ths-moderno.html` | `ths.html` |
