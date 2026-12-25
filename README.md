@@ -12,10 +12,10 @@ nos dois modelos:
 - **moderno** (escuro e ciano): `engesoftware-moderno.html`, PDF A4 de 2 páginas em `curriculo-engesoftware-moderno.pdf`;
 - **clássico** (fundo branco): `engesoftware.html` com `style.css`, PDF de 1 página em `curriculo-engesoftware.pdf`.
 
-Parte da versão da THS, com o foco em engenharia de dados: pipelines, arquitetura em camadas, qualidade e
-governança, PySpark, deep learning e monitoramento de modelos.
+Parte da versão da THS, com o foco em modelo em produção e engenharia de dados: pipelines, arquitetura em camadas,
+qualidade, PySpark, deep learning e monitoramento de modelos.
 
-As regras de escrita e de formato estão em [`TECNICAS.md`](TECNICAS.md).
+As regras do site estão em [`TECNICAS.md`](TECNICAS.md); a escrita segue a skill `/curriculo`.
 
 O PDF sai da impressão do navegador (botão "Salvar em PDF" ou Ctrl+P).
 
