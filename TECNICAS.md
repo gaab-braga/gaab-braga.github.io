@@ -46,5 +46,5 @@ o commit de origem está entre parênteses.
 - [ ] Cada termo do anúncio que está no currículo tem um fato ou projeto por trás.
 - [ ] O clássico tem 1 página e o moderno tem 2, sem texto cortado.
 - [ ] `pdftotext` devolve o texto na ordem certa e `pdffonts` não lista as fontes do texto como Type 3.
-- [ ] Links, datas e cidade conferidos.
+- [ ] Links e datas conferidos.
 - [ ] README da branch atualizado.
